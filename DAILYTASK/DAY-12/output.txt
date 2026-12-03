@@ -1,0 +1,51 @@
+
+1. ALL PRODUCTS
+ID: 101, Name: Laptop, Category: Electronics, Price: 55000.0, In Stock: true
+ID: 102, Name: Mouse, Category: Electronics, Price: 750.0, In Stock: true
+ID: 103, Name: Keyboard, Category: Electronics, Price: 1500.0, In Stock: false
+ID: 104, Name: Chair, Category: Furniture, Price: 4500.0, In Stock: true
+ID: 105, Name: Table, Category: Furniture, Price: 8000.0, In Stock: false
+ID: 106, Name: Headphones, Category: Electronics, Price: 2500.0, In Stock: true
+ID: 107, Name: Notebook, Category: Stationery, Price: 100.0, In Stock: true
+
+2. FILTERED PRODUCTS
+ID: 102, Name: Mouse, Category: Electronics, Price: 750.0, In Stock: true
+ID: 106, Name: Headphones, Category: Electronics, Price: 2500.0, In Stock: true
+
+3. FURNITURE OR STATIONERY
+ID: 104, Name: Chair, Category: Furniture, Price: 4500.0, In Stock: true
+ID: 105, Name: Table, Category: Furniture, Price: 8000.0, In Stock: false
+ID: 107, Name: Notebook, Category: Stationery, Price: 100.0, In Stock: true
+
+4. OUT OF STOCK PRODUCTS
+ID: 103, Name: Keyboard, Category: Electronics, Price: 1500.0, In Stock: false
+ID: 105, Name: Table, Category: Furniture, Price: 8000.0, In Stock: false
+
+5. FUNCTION TRANSFORMATION
+Laptop
+Mouse
+Keyboard
+Chair
+Table
+Headphones
+Notebook
+
+DISCOUNTED PRICES
+Laptop -> Discounted Price: 49500.0
+Mouse -> Discounted Price: 675.0
+Keyboard -> Discounted Price: 1350.0
+Chair -> Discounted Price: 4050.0
+Table -> Discounted Price: 7200.0
+Headphones -> Discounted Price: 2250.0
+Notebook -> Discounted Price: 90.0
+
+6. CONSUMER
+[All seven product details displayed again]
+
+7. SUPPLIER DEFAULT PRODUCT
+ID: 108, Name: USB Cable, Category: Electronics, Price: 300.0, In Stock: true
+
+FINAL PRODUCT COUNT: 8
+
+8. METHOD REFERENCES
+Suitable lambdas replaced with method references.

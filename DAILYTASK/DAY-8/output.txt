@@ -1,0 +1,43 @@
+
+1. EMPLOYEE LOOKUP
+Employee found: ID: 103, Name: Kavin, Department: IT, Salary: 90000.0
+
+2. DEPARTMENT FREQUENCY
+Finance: 2
+HR: 2
+IT: 3
+
+3. DEPARTMENT REPORT
+
+Department: Finance
+ID: 101, Name: Divya, Department: Finance, Salary: 85000.0
+ID: 107, Name: Sanjay, Department: Finance, Salary: 80000.0
+
+Department: HR
+ID: 102, Name: Priya, Department: HR, Salary: 65000.0
+ID: 105, Name: Rahul, Department: HR, Salary: 70000.0
+
+Department: IT
+ID: 104, Name: Arun, Department: IT, Salary: 75000.0
+ID: 103, Name: Kavin, Department: IT, Salary: 90000.0
+ID: 106, Name: Meena, Department: IT, Salary: 95000.0
+
+4. EMPLOYEES SORTED BY ID
+ID: 101, Name: Divya, Department: Finance, Salary: 85000.0
+ID: 102, Name: Priya, Department: HR, Salary: 65000.0
+ID: 103, Name: Kavin, Department: IT, Salary: 90000.0
+ID: 104, Name: Arun, Department: IT, Salary: 75000.0
+ID: 105, Name: Rahul, Department: HR, Salary: 70000.0
+ID: 106, Name: Meena, Department: IT, Salary: 95000.0
+ID: 107, Name: Sanjay, Department: Finance, Salary: 80000.0
+
+5. TOP 5 HIGHEST-PAID EMPLOYEES
+ID: 106, Name: Meena, Department: IT, Salary: 95000.0
+ID: 103, Name: Kavin, Department: IT, Salary: 90000.0
+ID: 101, Name: Divya, Department: Finance, Salary: 85000.0
+ID: 107, Name: Sanjay, Department: Finance, Salary: 80000.0
+ID: 104, Name: Arun, Department: IT, Salary: 75000.0
+
+6. MISSING hashCode() BUG
+Set size without hashCode(): 2
+Set size with equals() and hashCode(): 1

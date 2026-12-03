@@ -1,0 +1,27 @@
+
+LIBRARY CATALOGUE:
+[Java Programming, Python Basics, Data Structures, Database Management]
+
+UNIQUE BOOKS:
+[Java Programming, Python Basics, Operating Systems]
+
+NORMAL WAITLIST:
+[Arun, Priya, Kavin]
+Next student: Arun
+
+PRIORITY WAITLIST:
+Faculty - Kumar
+Faculty - Ravi
+Student - Arun
+Student - Priya
+
+BOOKS AFTER REMOVING OVERDUE ITEMS:
+[Java Programming, Data Structures]
+
+PERFORMANCE COMPARISON:
+ArrayList insertion time: <variable> ns
+LinkedList insertion time: <variable> ns
+ArrayList get(index) time: <variable> ns
+LinkedList get(index) time: <variable> ns
+
+Accessed values: 99999, 99999

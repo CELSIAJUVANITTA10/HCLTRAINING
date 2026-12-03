@@ -1,0 +1,32 @@
+
+1. GENERIC PAIR
+(101, Priya)
+
+2. BOUNDED GENERIC BOX
+Integer: 100
+Double: 45.75
+
+3. GENERIC MAX METHOD
+Maximum integer: 50
+Maximum string: Mango
+
+4. WILDCARD METHODS
+Total: 100.0
+Added numbers: [10, 20, 30]
+
+5. CSV FILE HANDLING
+PRODUCTS FROM CSV:
+ID: 101, Name: Laptop, Price: 55000
+ID: 102, Name: Mouse, Price: 750
+ID: 103, Name: Keyboard, Price: 1500
+
+6. AUTOCLOSEABLE - CLOSE ORDER
+Resource A opened
+Resource B opened
+Resource C opened
+Inside try block
+Resource C closed
+Resource B closed
+Resource A closed
+
+Program completed.

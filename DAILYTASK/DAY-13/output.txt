@@ -1,0 +1,27 @@
+
+===== SALES ANALYTICS REPORT =====
+
+1. TOTAL ORDERS
+Total orders: 1000
+
+2. REVENUE BY CATEGORY
+[Category-wise revenue calculated by the program]
+
+3. TOP 3 CUSTOMERS
+[Top three customers based on total purchase value]
+
+4. ORDER STATUS PARTITION
+Completed Orders: [calculated count]
+Non-Completed Orders: [calculated count]
+
+5. AVERAGE BASKET VALUE
+Average basket value: [calculated amount]
+
+6. UNIQUE PRODUCTS
+[Unique product names]
+
+7. SEQUENTIAL VS PARALLEL PROCESSING
+Sequential execution time: [varies] ms
+Parallel execution time: [varies] ms
+
+===== SALES ANALYTICS COMPLETED =====

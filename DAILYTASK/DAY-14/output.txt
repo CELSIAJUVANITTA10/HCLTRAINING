@@ -1,0 +1,29 @@
+
+===== SUBSCRIPTION CALCULATOR =====
+
+1. SUBSCRIPTION EXPIRY
+Customer: Priya
+Start Date: 2026-11-01
+Expiry Date: 2027-02-01
+Grace Expiry Date: 2027-02-08
+
+2. DAYS REMAINING
+Today: 2026-12-03
+Days remaining: 60
+
+3. GRACE PERIOD
+Grace period: 7 days
+Days until grace expiry: 67
+
+4. IST AND UTC CONVERSION
+IST Time: [current time in IST]
+UTC Time: [corresponding UTC time]
+Converted back to IST: [current time in IST]
+
+5. OPTIONAL LOOKUP
+Found: Arun
+
+6. CUSTOM EXCEPTION
+Subscription not found: 999
+
+===== SUBSCRIPTION CALCULATOR COMPLETED =====

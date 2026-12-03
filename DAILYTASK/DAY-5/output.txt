@@ -1,0 +1,34 @@
+
+===== CARD PAYMENT =====
+
+Transaction ID: TXN101
+Payer: Arun
+Processing Card Payment...
+Card ending: 5678
+Amount paid: Rs. 2000.0
+Card payment successful!
+
+===== UPI PAYMENT =====
+
+Payment Reference: ORDER-UPI-101
+
+Transaction ID: TXN102
+Payer: Priya
+Processing UPI Payment...
+UPI ID: priya@oksbi
+Amount paid: Rs. 1500.0
+UPI payment successful!
+
+===== CASH PAYMENT =====
+
+Transaction ID: TXN103
+Payer: Rahul
+Processing Cash Payment...
+Amount paid: Rs. 500.0
+Cash payment successful!
+
+===== REFUND =====
+Card refund processed: Rs. 500.0
+UPI refund processed: Rs. 300.0
+
+===== ALL PAYMENTS COMPLETED =====

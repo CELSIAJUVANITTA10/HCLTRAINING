@@ -1,0 +1,35 @@
+
+===== PRICE AGGREGATOR =====
+
+--- SEQUENTIAL EXECUTION ---
+Supplier A is fetching price...
+Supplier A returned: Rs.1000.0
+Supplier B is fetching price...
+Supplier B returned: Rs.950.0
+Supplier C is fetching price...
+Supplier C returned: Rs.1100.0
+Prices: 1000.0, 950.0, 1100.0
+Sequential time: ~4.50 seconds
+
+--- EXECUTOR SERVICE + CALLABLE ---
+Supplier A is fetching price...
+Supplier B is fetching price...
+Supplier C is fetching price...
+Supplier A returned: Rs.1000.0
+Supplier B returned: Rs.950.0
+Supplier C returned: Rs.1100.0
+Prices: [1000.0, 950.0, 1100.0]
+ExecutorService time: ~2.00 seconds
+
+--- COMPLETABLE FUTURE ---
+Supplier A is fetching price...
+Supplier B is fetching price...
+Supplier C is fetching price...
+Supplier A returned: Rs.1000.0
+Supplier B returned: Rs.950.0
+Supplier C failed: [exception details]
+Using fallback price: Rs.1050
+Prices: 1000.0, 950.0, 1050.0
+CompletableFuture time: ~2.00 seconds
+
+===== PRICE AGGREGATION COMPLETED =====

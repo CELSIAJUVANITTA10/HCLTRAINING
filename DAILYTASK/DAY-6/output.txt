@@ -1,0 +1,22 @@
+
+===== ORDER 1 =====
+Order placed successfully!
+Product: Laptop
+Quantity: 2
+Remaining stock: 3
+[AUDIT] Order processing attempted for Laptop, quantity: 2
+
+===== ORDER 2 =====
+[AUDIT] Order processing attempted for Mobile, quantity: 20
+Order failed: Insufficient stock! Available: 10
+
+===== ORDER 3 =====
+[AUDIT] Order processing attempted for Laptop, quantity: -5
+Invalid quantity: Quantity must be greater than zero
+
+===== ORDER 4 =====
+[AUDIT] Order processing attempted for Tablet, quantity: 2
+Order error: Unable to process order for product: Tablet
+Root cause: Product does not exist: Tablet
+
+===== ALL ORDERS PROCESSED =====

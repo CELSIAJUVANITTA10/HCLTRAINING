@@ -1,0 +1,31 @@
+
+===== ACCOUNT DETAILS =====
+Account Number: 1001
+Holder Name: Unknown
+Balance: Rs. 0.0
+
+Account Number: 1002
+Holder Name: Arun
+Balance: Rs. 0.0
+
+Account Number: 1003
+Holder Name: Priya
+Balance: Rs. 1500.0
+
+===== DEPOSIT =====
+Deposit successful!
+Current Balance: Rs. 2000.0
+
+===== WITHDRAWAL =====
+Withdrawal successful!
+
+===== UPDATED BALANCE =====
+Balance: Rs. 0.0
+
+===== EQUALS TEST =====
+Are accounts equal? false
+
+===== HASH CODE =====
+Account 1: 1001
+Account 2: 1002
+Account 3: 1003

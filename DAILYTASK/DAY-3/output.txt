@@ -1,0 +1,56 @@
+
+Enter your 4-digit PIN: 1234
+
+Login Successful!
+
+========== ATM MENU ==========
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Mini Statement
+5. Exit
+Enter your choice: 1
+Available Balance: Rs. 5000.0
+
+========== ATM MENU ==========
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Mini Statement
+5. Exit
+Enter your choice: 2
+Enter deposit amount: 2000
+Deposit Successful!
+Updated Balance: Rs. 7000.0
+
+========== ATM MENU ==========
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Mini Statement
+5. Exit
+Enter your choice: 3
+Enter withdrawal amount: 1000
+Withdrawal Successful!
+Remaining Balance: Rs. 6000.0
+
+========== ATM MENU ==========
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Mini Statement
+5. Exit
+Enter your choice: 4
+
+======= MINI STATEMENT =======
+Deposited: Rs. 2000.0
+Withdrawn: Rs. 1000.0
+
+========== ATM MENU ==========
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Mini Statement
+5. Exit
+Enter your choice: 5
+Thank you for using our ATM!

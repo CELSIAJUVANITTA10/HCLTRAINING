@@ -1,0 +1,64 @@
+
+Book added successfully!
+Book added successfully!
+Book added successfully!
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. View Books
+2. Add Book
+3. Issue Book
+4. Return Book
+5. Exit
+
+Enter your choice: 1
+
+===== BOOK LIST =====
+Book ID: 101, Title: Java Programming, Author: James Gosling, Available: true
+Book ID: 102, Title: Python Basics, Author: Guido van Rossum, Available: true
+Book ID: 103, Title: Data Structures, Author: Mark Allen, Available: true
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. View Books
+2. Add Book
+3. Issue Book
+4. Return Book
+5. Exit
+
+Enter your choice: 3
+Enter Book ID to issue: 101
+Book issued successfully!
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. View Books
+2. Add Book
+3. Issue Book
+4. Return Book
+5. Exit
+
+Enter your choice: 1
+
+===== BOOK LIST =====
+Book ID: 101, Title: Java Programming, Author: James Gosling, Available: false
+Book ID: 102, Title: Python Basics, Author: Guido van Rossum, Available: true
+Book ID: 103, Title: Data Structures, Author: Mark Allen, Available: true
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. View Books
+2. Add Book
+3. Issue Book
+4. Return Book
+5. Exit
+
+Enter your choice: 4
+Enter Book ID to return: 101
+Book returned successfully!
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. View Books
+2. Add Book
+3. Issue Book
+4. Return Book
+5. Exit
+
+Enter your choice: 5
+Exiting Library Management System...

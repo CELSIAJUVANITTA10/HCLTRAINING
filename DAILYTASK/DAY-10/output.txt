@@ -1,0 +1,49 @@
+
+===== STACK MEMORY EXPERIMENT =====
+StackOverflowError caught!
+Approximate recursion depth: <varies by JVM>
+
+===== STRING VS STRINGBUILDER =====
+String concatenation length: 20000
+String concatenation time: <varies> ns
+
+StringBuilder length: 20000
+StringBuilder time: <varies> ns
+
+===== INTEGER CACHE =====
+a == b: true
+x == y: false
+x.equals(y): true
+
+===== PROMPT / REVIEW DRILL =====
+1. Issue: Duplicate student ID
+   Fix: Validate student ID before adding.
+
+2. Issue: Invalid student data
+   Fix: Validate student details.
+
+3. Issue: Direct modification of internal list
+   Fix: Return a defensive copy.
+
+4. Issue: Unnecessary String concatenation
+   Fix: Use StringBuilder.
+
+5. Issue: Incorrect Integer comparison
+   Fix: Use equals() for value comparison.
+
+6. Issue: Uncontrolled recursion
+   Fix: Add a proper base condition.
+
+7. Issue: Unused objects
+   Fix: Avoid unnecessary object creation.
+
+===== STUDENT SERVICE TEST =====
+Student found by ID: <student details>
+Student found by name: <student details>
+
+All students:
+<student records>
+
+Validation test: Duplicate student ID
+
+===== PROGRAM COMPLETED =====
