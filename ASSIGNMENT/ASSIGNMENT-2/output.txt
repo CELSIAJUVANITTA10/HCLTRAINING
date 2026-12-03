@@ -1,0 +1,27 @@
+
+----- STUDENT ANALYTICS -----
+Passed Students: 6
+Highest Mark: 90.0
+Average Mark: 60.90
+
+Student with ID 115 not found.
+=================================
+       STUDENT REPORT
+=================================
+Total Students : 10
+Passed Students: 6
+Highest Mark   : 90.00
+Average Mark   : 60.90
+=================================
+
+----- STUDENT GRADES -----
+101 | Arun | 85.0 | Grade: A
+102 | Priya | 45.0 | Grade: F
+103 | Kavin | 72.0 | Grade: B
+104 | Divya | 38.0 | Grade: F
+105 | Rahul | 90.0 | Grade: A+
+106 | Meena | 55.0 | Grade: D
+107 | Vijay | 49.0 | Grade: F
+108 | Nisha | 67.0 | Grade: C
+109 | Surya | 30.0 | Grade: F
+110 | Anu | 78.0 | Grade: B

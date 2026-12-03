@@ -1,0 +1,9 @@
+
+Students who scored 50 or above:
+--------------------------------
+ID: 101 | Name: Arun | Marks: 85.0
+ID: 103 | Name: Kavin | Marks: 72.0
+ID: 105 | Name: Rahul | Marks: 90.0
+ID: 106 | Name: Meena | Marks: 55.0
+ID: 108 | Name: Nisha | Marks: 67.0
+ID: 110 | Name: Anu | Marks: 78.0
