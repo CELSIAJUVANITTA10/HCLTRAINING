@@ -1,0 +1,22 @@
+DAY-16: Git Branching, Merging and Rebasing
+
+Task 1: Branching and Merge Conflict
+- Created feature-A and feature-B.
+- Modified the same line in app.txt.
+- Merged both branches.
+- Resolved the merge conflict successfully.
+
+Task 2: Rebasing
+- Created feature-rebase.
+- Added a feature commit.
+- Updated master with another commit.
+- Rebased feature-rebase onto master.
+- Verified the updated commit history.
+
+Task 3: Risks of Rebasing Shared Branches
+- Rebase rewrites commit history.
+- Commit hashes change.
+- It can cause synchronization issues for other developers.
+- Use rebase for private branches and merge for shared branches.
+
+Status: All tasks completed successfully.
