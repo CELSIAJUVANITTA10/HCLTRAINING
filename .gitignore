@@ -1,0 +1,20 @@
+
+# Maven build directory
+target/
+
+# Java compiled files
+*.class
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs
+*.log
