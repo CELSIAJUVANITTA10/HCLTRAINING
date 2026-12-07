@@ -1,0 +1,118 @@
+DAY 19 – EMPLOYEE MANAGEMENT SYSTEM
+HCL TRAINING – SQL & MYSQL
+
+========================================
+1. DATABASE CREATION
+========================================
+
+Database Name: employee_management
+
+Tables Created:
+1. departments
+2. employees
+
+========================================
+2. DATA INSERTION
+========================================
+
+Departments Inserted: 5
+Employees Inserted: 30
+
+Department Records:
+1. IT
+2. HR
+3. Finance
+4. Marketing
+5. Sales
+
+Employee Count Verification:
+
+SELECT COUNT(*) FROM employees;
+
+Expected Result:
+30
+
+========================================
+3. FILTERING AND SORTING QUERIES
+========================================
+
+Q1. Employees earning between 50000 and 80000.
+Concept: BETWEEN
+
+Q2. Employees whose names start with A.
+Concept: LIKE 'A%'
+
+Q3. Employees belonging to IT, HR or Finance.
+Concept: IN and JOIN
+
+Q4. Employees earning more than 60000.
+Concept: Greater Than (>)
+
+Q5. Employees earning less than or equal to 50000.
+Concept: Less Than or Equal (<=)
+
+Q6. Employees working in Chennai.
+Concept: WHERE and Equality
+
+Q7. Employees hired between 2021 and 2023.
+Concept: BETWEEN and DATE
+
+Q8. Employees whose names contain the letter 'a'.
+Concept: LIKE '%a%'
+
+Q9. Employees sorted by salary in descending order.
+Concept: ORDER BY DESC
+
+Q10. Top 5 highest-paid employees.
+Concept: ORDER BY and LIMIT
+
+Q11. Employees not belonging to IT or HR.
+Concept: NOT IN and JOIN
+
+Q12. Chennai employees earning between 40000 and 70000, sorted by salary.
+Concept: BETWEEN, AND and ORDER BY
+
+========================================
+4. TRANSACTION MANAGEMENT
+========================================
+
+COMMIT PRACTICE:
+
+Initial Salary:
+Arun – 55000
+
+Updated Salary:
+Arun – 60000
+
+Operation:
+COMMIT
+
+Expected Final Salary:
+60000
+
+ROLLBACK PRACTICE:
+
+Temporary Updated Salary:
+Arun – 65000
+
+Operation:
+ROLLBACK
+
+Expected Final Salary:
+60000
+
+========================================
+5. VERIFICATION
+========================================
+
+Database: employee_management
+Department Count: 5
+Employee Count: 30
+
+Transaction Verification:
+COMMIT – Verify in MySQL Workbench
+ROLLBACK – Verify in MySQL Workbench
+
+========================================
+END OF DAY 19 ASSIGNMENT
+========================================
