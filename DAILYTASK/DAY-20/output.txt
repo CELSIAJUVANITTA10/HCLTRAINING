@@ -1,0 +1,90 @@
+
+DAY 20 - E-COMMERCE SQL REPORTING
+=================================
+
+Database: ecommerce_day20
+DBMS: MySQL 8.0
+
+Q1. CUSTOMERS WHO NEVER PLACED AN ORDER
+---------------------------------------
+customer_id | customer_name
+4           | Divya
+
+
+Q2. TOTAL REVENUE PER CATEGORY
+------------------------------
+category_name | total_revenue
+Books         | 7000.00
+Electronics   | 7000.00
+Clothing      | 3000.00
+
+
+Q3. CATEGORIES WITH AVERAGE ORDER REVENUE ABOVE 3000
+----------------------------------------------------
+category_name | average_order_revenue
+Books         | 7000.00
+Electronics   | 3500.00
+
+
+Q4. EMPLOYEE-MANAGER PAIRS
+--------------------------
+employee | manager
+Ravi     | NULL
+Meena    | Ravi
+Kumar    | Ravi
+Anu      | Meena
+
+
+Q5. PRODUCTS AND SUPPLIERS USING UNION
+--------------------------------------
+type     | name
+Product  | Headphones
+Product  | Laptop
+Product  | Mobile
+Product  | Novel
+Product  | Shirt
+Supplier | ABC Traders
+Supplier | Global Stores
+Supplier | XYZ Suppliers
+
+
+Q6. CUSTOMERS WITH MORE THAN ONE ORDER
+--------------------------------------
+customer_name | total_orders
+Arun          | 2
+
+
+Q7. HIGHEST-VALUE ORDER PER CUSTOMER
+------------------------------------
+customer_id | order_id | total_amount
+1           | 101      | 5000.00
+2           | 103      | 7000.00
+3           | 104      | 2000.00
+
+
+Q8. PRODUCTS WITHOUT SUPPLIERS
+------------------------------
+product_id | product_name
+5          | Headphones
+
+
+Q9. TOTAL REVENUE PER CUSTOMER
+------------------------------
+customer_name | total_revenue
+Arun          | 8000.00
+Priya         | 7000.00
+Karthik       | 2000.00
+
+
+Q10. ORDER CLASSIFICATION
+-------------------------
+order_id | total_amount | order_category
+101      | 5000.00      | High
+102      | 3000.00      | Medium
+103      | 7000.00      | High
+104      | 2000.00      | Low
+
+
+=================================
+END OF DAY 20
+=================================
