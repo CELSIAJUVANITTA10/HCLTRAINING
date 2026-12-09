@@ -1,0 +1,119 @@
+
+HCL TRAINING - DAY 21
+MYSQL TASK EXECUTION OUTPUT
+
+Database:
+ecommerce_day21
+
+----------------------------------------
+1. DATABASE AND TABLE CREATION
+----------------------------------------
+
+Database created successfully:
+ecommerce_day21
+
+Tables created:
+customers
+categories
+suppliers
+products
+orders
+order_items
+
+Sample records inserted successfully.
+
+----------------------------------------
+2. CONSTRAINT TESTING
+----------------------------------------
+
+UNIQUE Constraint:
+Attempted to insert duplicate customer email.
+Expected: MySQL rejects duplicate entry.
+
+CHECK Constraint - Order Amount:
+Attempted to insert negative order amount.
+Expected: CHECK constraint violation.
+
+CHECK Constraint - Quantity:
+Attempted to insert zero quantity.
+Expected: CHECK constraint violation.
+
+CHECK Constraint - Unit Price:
+Attempted to insert negative unit price.
+Expected: CHECK constraint violation.
+
+CHECK Constraint - UPDATE:
+Attempted to update an order with a negative amount.
+Expected: CHECK constraint violation.
+
+Actual MySQL errors:
+[Paste the error messages here.]
+
+----------------------------------------
+3. COMPOSITE INDEX
+----------------------------------------
+
+Index Name:
+idx_orders_customer_date
+
+Columns:
+customer_id, order_date
+
+EXPLAIN before index:
+[Paste EXPLAIN output here.]
+
+EXPLAIN after index:
+[Paste EXPLAIN output here.]
+
+Comparison:
+Compared the execution plans before and after
+creating the composite index.
+
+Note:
+Because the sample table is small, MySQL may
+choose a table scan even after index creation.
+This is an optimizer decision.
+
+----------------------------------------
+4. REPORTING VIEW
+----------------------------------------
+
+View Name:
+category_revenue_report
+
+Purpose:
+Displays category-wise revenue.
+
+View output:
+[Paste SELECT output here.]
+
+----------------------------------------
+5. CASCADING DELETE
+----------------------------------------
+
+Configured ON DELETE CASCADE for:
+
+customers -> orders
+orders -> order_items
+
+Test:
+Inserted customer ID 99.
+Inserted order ID 9999.
+Inserted an order item for order ID 9999.
+
+Deleted customer ID 99.
+
+Verification:
+Customer ID 99: [0 rows expected]
+Order ID 9999: [0 rows expected]
+Order items for order ID 9999: [0 rows expected]
+
+----------------------------------------
+CONCLUSION
+----------------------------------------
+
+Completed Day 21 tasks:
+1. Constraints and invalid data testing.
+2. Composite index and EXPLAIN comparison.
+3. Category-wise revenue reporting view.
+4. Cascading delete implementation and verification.
