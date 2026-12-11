@@ -1,0 +1,92 @@
+========== STUDENT PERFORMANCE ANALYTICS ==========
+
+--- ALL STUDENTS ---
+ID: 101 | Name: Arun | Department: CSE | Semester: 5 | Total: 270.0 | Average: 90.00 | Percentage: 90.00% | Performance: Excellent
+ID: 102 | Name: Priya | Department: IT | Semester: 5 | Total: 240.0 | Average: 80.00 | Percentage: 80.00% | Performance: Good
+ID: 103 | Name: Kumar | Department: CSE | Semester: 5 | Total: 195.0 | Average: 65.00 | Percentage: 65.00% | Performance: Average
+ID: 104 | Name: Divya | Department: ECE | Semester: 5 | Total: 277.0 | Average: 92.33 | Percentage: 92.33% | Performance: Excellent
+ID: 105 | Name: Ravi | Department: IT | Semester: 5 | Total: 240.0 | Average: 80.00 | Percentage: 80.00% | Performance: Good
+ID: 106 | Name: Meena | Department: CSE | Semester: 5 | Total: 270.0 | Average: 90.00 | Percentage: 90.00% | Performance: Excellent
+ID: 107 | Name: Karthik | Department: ECE | Semester: 5 | Total: 180.0 | Average: 60.00 | Percentage: 60.00% | Performance: Average
+ID: 108 | Name: Nisha | Department: IT | Semester: 5 | Total: 277.0 | Average: 92.33 | Percentage: 92.33% | Performance: Excellent
+ID: 109 | Name: Sanjay | Department: CSE | Semester: 5 | Total: 225.0 | Average: 75.00 | Percentage: 75.00% | Performance: Good
+ID: 110 | Name: Anu | Department: ECE | Semester: 5 | Total: 263.0 | Average: 87.67 | Percentage: 87.67% | Performance: Good
+
+--- STUDENTS SCORING ABOVE 75% ---
+ID: 101 | Name: Arun | Department: CSE | Semester: 5 | Total: 270.0 | Average: 90.00 | Percentage: 90.00% | Performance: Excellent
+ID: 102 | Name: Priya | Department: IT | Semester: 5 | Total: 240.0 | Average: 80.00 | Percentage: 80.00% | Performance: Good
+ID: 104 | Name: Divya | Department: ECE | Semester: 5 | Total: 277.0 | Average: 92.33 | Percentage: 92.33% | Performance: Excellent
+ID: 105 | Name: Ravi | Department: IT | Semester: 5 | Total: 240.0 | Average: 80.00 | Percentage: 80.00% | Performance: Good
+ID: 106 | Name: Meena | Department: CSE | Semester: 5 | Total: 270.0 | Average: 90.00 | Percentage: 90.00% | Performance: Excellent
+ID: 108 | Name: Nisha | Department: IT | Semester: 5 | Total: 277.0 | Average: 92.33 | Percentage: 92.33% | Performance: Excellent
+ID: 110 | Name: Anu | Department: ECE | Semester: 5 | Total: 263.0 | Average: 87.67 | Percentage: 87.67% | Performance: Good
+
+--- OVERALL AVERAGE ---
+Overall Average: 79.70
+
+--- TOPPER ---
+ID: 104 | Name: Divya | Department: ECE | Semester: 5 | Total: 277.0 | Average: 92.33 | Percentage: 92.33% | Performance: Excellent
+
+--- DEPARTMENT-WISE GROUPING ---
+
+Department: CSE
+ID: 101 | Name: Arun | Department: CSE | Semester: 5 | Total: 270.0 | Average: 90.00 | Percentage: 90.00% | Performance: Excellent
+ID: 103 | Name: Kumar | Department: CSE | Semester: 5 | Total: 195.0 | Average: 65.00 | Percentage: 65.00% | Performance: Average
+ID: 106 | Name: Meena | Department: CSE | Semester: 5 | Total: 270.0 | Average: 90.00 | Percentage: 90.00% | Performance: Excellent
+ID: 109 | Name: Sanjay | Department: CSE | Semester: 5 | Total: 225.0 | Average: 75.00 | Percentage: 75.00% | Performance: Good
+
+Department: ECE
+ID: 104 | Name: Divya | Department: ECE | Semester: 5 | Total: 277.0 | Average: 92.33 | Percentage: 92.33% | Performance: Excellent
+ID: 107 | Name: Karthik | Department: ECE | Semester: 5 | Total: 180.0 | Average: 60.00 | Percentage: 60.00% | Performance: Average
+ID: 110 | Name: Anu | Department: ECE | Semester: 5 | Total: 263.0 | Average: 87.67 | Percentage: 87.67% | Performance: Good
+
+Department: IT
+ID: 102 | Name: Priya | Department: IT | Semester: 5 | Total: 240.0 | Average: 80.00 | Percentage: 80.00% | Performance: Good
+ID: 105 | Name: Ravi | Department: IT | Semester: 5 | Total: 240.0 | Average: 80.00 | Percentage: 80.00% | Performance: Good
+ID: 108 | Name: Nisha | Department: IT | Semester: 5 | Total: 277.0 | Average: 92.33 | Percentage: 92.33% | Performance: Excellent
+
+--- SORTED BY TOTAL MARKS ---
+ID: 104 | Name: Divya | Department: ECE | Semester: 5 | Total: 277.0 | Average: 92.33 | Percentage: 92.33% | Performance: Excellent
+ID: 108 | Name: Nisha | Department: IT | Semester: 5 | Total: 277.0 | Average: 92.33 | Percentage: 92.33% | Performance: Excellent
+ID: 101 | Name: Arun | Department: CSE | Semester: 5 | Total: 270.0 | Average: 90.00 | Percentage: 90.00% | Performance: Excellent
+ID: 106 | Name: Meena | Department: CSE | Semester: 5 | Total: 270.0 | Average: 90.00 | Percentage: 90.00% | Performance: Excellent
+ID: 110 | Name: Anu | Department: ECE | Semester: 5 | Total: 263.0 | Average: 87.67 | Percentage: 87.67% | Performance: Good
+ID: 102 | Name: Priya | Department: IT | Semester: 5 | Total: 240.0 | Average: 80.00 | Percentage: 80.00% | Performance: Good
+ID: 105 | Name: Ravi | Department: IT | Semester: 5 | Total: 240.0 | Average: 80.00 | Percentage: 80.00% | Performance: Good
+ID: 109 | Name: Sanjay | Department: CSE | Semester: 5 | Total: 225.0 | Average: 75.00 | Percentage: 75.00% | Performance: Good
+ID: 103 | Name: Kumar | Department: CSE | Semester: 5 | Total: 195.0 | Average: 65.00 | Percentage: 65.00% | Performance: Average
+ID: 107 | Name: Karthik | Department: ECE | Semester: 5 | Total: 180.0 | Average: 60.00 | Percentage: 60.00% | Performance: Average
+
+--- SEARCH STUDENT ---
+ID: 105 | Name: Ravi | Department: IT | Semester: 5 | Total: 240.0 | Average: 80.00 | Percentage: 80.00% | Performance: Good
+
+--- DEPARTMENT PERFORMANCE REPORT ---
+CSE | Students: 4 | Average: 80.00 | Highest Total: 270.00
+ECE | Students: 3 | Average: 80.00 | Highest Total: 277.00
+IT | Students: 3 | Average: 84.11 | Highest Total: 277.00
+
+--- SMART STUDENT INSIGHTS ---
+Arun | Performance: Excellent | Needs improvement in: SQL
+Priya | Performance: Good | Needs improvement in: Java
+Kumar | Performance: Average | Needs improvement in: Java
+Divya | Performance: Excellent | Needs improvement in: Python
+Ravi | Performance: Good | Needs improvement in: SQL
+Meena | Performance: Excellent | Needs improvement in: Java
+Karthik | Performance: Average | Needs improvement in: Java
+Nisha | Performance: Excellent | Needs improvement in: Python
+Sanjay | Performance: Good | Needs improvement in: Java
+Anu | Performance: Good | Needs improvement in: Python
+
+--- ASYNCHRONOUS DEPARTMENT REPORT ---
+Department averages calculated asynchronously:
+CSE: 72.50%
+ECE: 80.00%
+IT: 84.11%
+
+--- COLLECTION INFORMATION ---
+Total students: 10
+Student list created using List.of().
+The list cannot be modified.
+
+========== ANALYTICS COMPLETED ==========
+

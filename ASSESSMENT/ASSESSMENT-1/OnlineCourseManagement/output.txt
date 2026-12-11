@@ -1,0 +1,402 @@
+SQL COURSE ENROLLMENT AND PAYMENT MANAGEMENT SYSTEM
+
+==============================================
+
+DATABASE
+--------
+CREATE DATABASE CourseManagement;
+USE CourseManagement;
+
+Expected:
+Database created successfully.
+Database changed.
+
+
+TASK 1: CREATE FOUR TABLES
+--------------------------
+CREATE TABLE Student (...);
+CREATE TABLE Course (...);
+CREATE TABLE Enrollment (...);
+CREATE TABLE Payment (...);
+
+Expected:
+Query OK, 0 rows affected
+(Query OK message for each table creation)
+
+
+TASK 2: INSERT RECORDS
+----------------------
+Student: 10 rows inserted
+Course: 5 rows inserted
+Enrollment: 15 rows inserted
+Payment: 15 rows inserted
+
+SELECT * FROM Student;
+
++------------+--------------+------------+-----------------+---------------+
+| student_id | student_name | department | email           | admission_date|
++------------+--------------+------------+-----------------+---------------+
+|          1 | Arun         | CSE        | arun@gmail.com  | 2025-06-10    |
+|          2 | Priya        | ECE        | priya@gmail.com | 2025-06-11    |
+|          3 | Kumar        | IT         | kumar@gmail.com | 2025-06-12    |
+|          4 | Divya        | CSE        | divya@gmail.com | 2025-06-13    |
+|          5 | Kavin        | ECE        | kavin@gmail.com | 2025-06-14    |
+|          6 | Nila         | IT         | nila@gmail.com  | 2025-06-15    |
+|          7 | Ram          | CSE        | ram@gmail.com   | 2025-06-16    |
+|          8 | Sneha        | ECE        | sneha@gmail.com | 2025-06-17    |
+|          9 | Ajay         | IT         | ajay@gmail.com  | 2025-06-18    |
+|         10 | Meena        | CSE        | meena@gmail.com | 2025-06-19    |
++------------+--------------+------------+-----------------+---------------+
+10 rows in set
+
+SELECT * FROM Course;
+
++-----------+----------------------+-------------+------------+
+| course_id | course_name          | category    | course_fee |
++-----------+----------------------+-------------+------------+
+|       101 | Java Programming     | Programming |   10000.00 |
+|       102 | Python Programming   | Programming |    8000.00 |
+|       103 | Web Development      | Development |   15000.00 |
+|       104 | Database Management  | Database    |    5000.00 |
+|       105 | Machine Learning     | AI          |   20000.00 |
++-----------+----------------------+-------------+------------+
+5 rows in set
+
+SELECT * FROM Enrollment;
+
++---------------+------------+-----------+-----------------+-----------+
+| enrollment_id | student_id | course_id | enrollment_date | status    |
++---------------+------------+-----------+-----------------+-----------+
+|          1001 |          1 |       101 | 2025-07-01      | ENROLLED  |
+|          1002 |          1 |       102 | 2025-07-02      | ENROLLED  |
+|          1003 |          2 |       101 | 2025-07-03      | COMPLETED |
+|          1004 |          2 |       103 | 2025-07-04      | ENROLLED  |
+|          1005 |          3 |       102 | 2025-07-05      | ENROLLED  |
+|          1006 |          3 |       104 | 2025-07-06      | COMPLETED |
+|          1007 |          4 |       101 | 2025-07-07      | ENROLLED  |
+|          1008 |          4 |       105 | 2025-07-08      | ENROLLED  |
+|          1009 |          5 |       103 | 2025-07-09      | ENROLLED  |
+|          1010 |          6 |       102 | 2025-07-10      | COMPLETED |
+|          1011 |          7 |       101 | 2025-07-11      | ENROLLED  |
+|          1012 |          7 |       104 | 2025-07-12      | ENROLLED  |
+|          1013 |          8 |       105 | 2025-07-13      | ENROLLED  |
+|          1014 |          8 |       103 | 2025-07-14      | ENROLLED  |
+|          1015 |          9 |       102 | 2025-07-15      | ENROLLED  |
++---------------+------------+-----------+-----------------+-----------+
+15 rows in set
+
+SELECT * FROM Payment;
+
++------------+---------------+----------+--------------+----------------+
+| payment_id | enrollment_id | amount   | payment_date | payment_status |
++------------+---------------+----------+--------------+----------------+
+|       2001 |          1001 | 10000.00 | 2025-07-02   | SUCCESS        |
+|       2002 |          1002 |  8000.00 | 2025-07-03   | SUCCESS        |
+|       2003 |          1003 | 10000.00 | 2025-07-04   | SUCCESS        |
+|       2004 |          1004 |     0.00 | 2025-07-05   | PENDING        |
+|       2005 |          1005 |  8000.00 | 2025-07-06   | SUCCESS        |
+|       2006 |          1006 |  5000.00 | 2025-07-07   | SUCCESS        |
+|       2007 |          1007 | 10000.00 | 2025-07-08   | SUCCESS        |
+|       2008 |          1008 |  5000.00 | 2025-07-09   | PENDING        |
+|       2009 |          1009 | 15000.00 | 2025-07-10   | SUCCESS        |
+|       2010 |          1010 |  8000.00 | 2025-07-11   | SUCCESS        |
+|       2011 |          1011 | 10000.00 | 2025-07-12   | SUCCESS        |
+|       2012 |          1012 |     0.00 | 2025-07-13   | FAILED         |
+|       2013 |          1013 | 20000.00 | 2025-07-14   | SUCCESS        |
+|       2014 |          1014 |     0.00 | 2025-07-15   | PENDING        |
+|       2015 |          1015 |  8000.00 | 2025-07-16   | SUCCESS        |
++------------+---------------+----------+--------------+----------------+
+15 rows in set
+
+
+TASK 3: STUDENTS IN CSE DEPARTMENT
+---------------------------------
+Query:
+SELECT student_id, student_name, department
+FROM Student
+WHERE department = 'CSE';
+
+Expected Output:
++------------+--------------+------------+
+| student_id | student_name | department |
++------------+--------------+------------+
+|          1 | Arun         | CSE        |
+|          4 | Divya        | CSE        |
+|          7 | Ram          | CSE        |
+|         10 | Meena        | CSE        |
++------------+--------------+------------+
+4 rows in set
+
+
+TASK 4: COURSES WITH FEES BETWEEN 5000 AND 20000
+------------------------------------------------
+Query:
+SELECT course_id, course_name, course_fee
+FROM Course
+WHERE course_fee BETWEEN 5000 AND 20000;
+
+Expected Output:
++-----------+----------------------+------------+
+| course_id | course_name          | course_fee |
++-----------+----------------------+------------+
+|       101 | Java Programming     |   10000.00 |
+|       102 | Python Programming   |    8000.00 |
+|       103 | Web Development      |   15000.00 |
+|       104 | Database Management  |    5000.00 |
+|       105 | Machine Learning     |   20000.00 |
++-----------+----------------------+------------+
+5 rows in set
+
+
+TASK 5: STUDENTS ENROLLED IN MULTIPLE COURSES
+---------------------------------------------
+Query:
+SELECT s.student_id, s.student_name,
+       COUNT(e.course_id) AS total_courses
+FROM Student s
+INNER JOIN Enrollment e ON s.student_id = e.student_id
+GROUP BY s.student_id, s.student_name
+HAVING COUNT(e.course_id) > 1;
+
+Expected Output:
++------------+--------------+---------------+
+| student_id | student_name | total_courses |
++------------+--------------+---------------+
+|          1 | Arun         |             2 |
+|          2 | Priya        |             2 |
+|          3 | Kumar        |             2 |
+|          4 | Divya        |             2 |
+|          7 | Ram          |             2 |
+|          8 | Sneha        |             2 |
++------------+--------------+---------------+
+6 rows in set
+
+
+TASK 6: ALL STUDENTS INCLUDING THOSE WITHOUT ENROLLMENTS
+--------------------------------------------------------
+Query:
+SELECT s.student_id, s.student_name, e.enrollment_id
+FROM Student s
+LEFT JOIN Enrollment e ON s.student_id = e.student_id;
+
+Expected Output:
++------------+--------------+---------------+
+| student_id | student_name | enrollment_id |
++------------+--------------+---------------+
+|          1 | Arun         |          1001 |
+|          1 | Arun         |          1002 |
+|          2 | Priya        |          1003 |
+|          2 | Priya        |          1004 |
+|          3 | Kumar        |          1005 |
+|          3 | Kumar        |          1006 |
+|          4 | Divya        |          1007 |
+|          4 | Divya        |          1008 |
+|          5 | Kavin        |          1009 |
+|          6 | Nila         |          1010 |
+|          7 | Ram          |          1011 |
+|          7 | Ram          |          1012 |
+|          8 | Sneha        |          1013 |
+|          8 | Sneha        |          1014 |
+|          9 | Ajay         |          1015 |
+|         10 | Meena        |          NULL |
++------------+--------------+---------------+
+16 rows in set
+
+
+TASK 7: COURSE-WISE ENROLLMENT REPORT
+------------------------------------
+Query:
+SELECT c.course_name,
+       COUNT(e.enrollment_id) AS total_enrollments
+FROM Course c
+LEFT JOIN Enrollment e ON c.course_id = e.course_id
+GROUP BY c.course_id, c.course_name;
+
+Expected Output:
++----------------------+--------------------+
+| course_name          | total_enrollments  |
++----------------------+--------------------+
+| Java Programming     |                  4 |
+| Python Programming   |                  4 |
+| Web Development      |                  3 |
+| Database Management  |                  2 |
+| Machine Learning     |                  2 |
++----------------------+--------------------+
+5 rows in set
+
+
+TASK 8: COURSES HAVING MORE THAN THREE ENROLLMENTS
+--------------------------------------------------
+Query:
+SELECT c.course_name,
+       COUNT(e.enrollment_id) AS total_enrollments
+FROM Course c
+INNER JOIN Enrollment e ON c.course_id = e.course_id
+GROUP BY c.course_id, c.course_name
+HAVING COUNT(e.enrollment_id) > 3;
+
+Expected Output:
++--------------------+--------------------+
+| course_name        | total_enrollments  |
++--------------------+--------------------+
+| Java Programming   |                  4 |
+| Python Programming |                  4 |
++--------------------+--------------------+
+2 rows in set
+
+
+TASK 9: TOTAL REVENUE FROM SUCCESSFUL PAYMENTS
+----------------------------------------------
+Query:
+SELECT SUM(amount) AS total_revenue
+FROM Payment
+WHERE payment_status = 'SUCCESS';
+
+Expected Output:
++---------------+
+| total_revenue |
++---------------+
+|     112000.00 |
++---------------+
+1 row in set
+
+Total successful payments: 11
+Total revenue: Rs. 1,12,000.00
+
+
+TASK 10: CREATE AND DISPLAY VIEW
+--------------------------------
+Query:
+CREATE VIEW EnrollmentReport AS
+SELECT s.student_name, c.course_name,
+       e.enrollment_date, p.payment_status
+FROM Student s
+INNER JOIN Enrollment e ON s.student_id = e.student_id
+INNER JOIN Course c ON e.course_id = c.course_id
+INNER JOIN Payment p ON e.enrollment_id = p.enrollment_id;
+
+SELECT * FROM EnrollmentReport;
+
+Expected Output:
++--------------+----------------------+-----------------+----------------+
+| student_name | course_name          | enrollment_date | payment_status |
++--------------+----------------------+-----------------+----------------+
+| Arun         | Java Programming     | 2025-07-01      | SUCCESS        |
+| Arun         | Python Programming   | 2025-07-02      | SUCCESS        |
+| Priya        | Java Programming     | 2025-07-03      | SUCCESS        |
+| Priya        | Web Development      | 2025-07-04      | PENDING        |
+| Kumar        | Python Programming   | 2025-07-05      | SUCCESS        |
+| Kumar        | Database Management  | 2025-07-06      | SUCCESS        |
+| Divya        | Java Programming     | 2025-07-07      | SUCCESS        |
+| Divya        | Machine Learning     | 2025-07-08      | PENDING        |
+| Kavin        | Web Development      | 2025-07-09      | SUCCESS        |
+| Nila         | Python Programming   | 2025-07-10      | SUCCESS        |
+| Ram          | Java Programming     | 2025-07-11      | SUCCESS        |
+| Ram          | Database Management  | 2025-07-12      | FAILED         |
+| Sneha        | Machine Learning     | 2025-07-13      | SUCCESS        |
+| Sneha        | Web Development      | 2025-07-14      | PENDING        |
+| Ajay         | Python Programming   | 2025-07-15      | SUCCESS        |
++--------------+----------------------+-----------------+----------------+
+15 rows in set
+
+
+TASK 11: CREATE INDEX
+---------------------
+Query:
+CREATE INDEX idx_student_enrollment
+ON Enrollment(student_id);
+
+Expected:
+Query OK, 0 rows affected
+Index created successfully.
+
+Search query:
+SELECT * FROM Enrollment WHERE student_id = 1;
+
+Expected Output:
++---------------+------------+-----------+-----------------+----------+
+| enrollment_id | student_id | course_id | enrollment_date | status   |
++---------------+------------+-----------+-----------------+----------+
+|          1001 |          1 |       101 | 2025-07-01      | ENROLLED |
+|          1002 |          1 |       102 | 2025-07-02      | ENROLLED |
++---------------+------------+-----------+-----------------+----------+
+2 rows in set
+
+
+TASK 12: TRANSACTION USING COMMIT AND ROLLBACK
+----------------------------------------------
+ROLLBACK example:
+
+START TRANSACTION;
+UPDATE Student
+SET student_name = 'Arun Kumar'
+WHERE student_id = 1;
+
+Before ROLLBACK:
++------------+--------------+
+| student_id | student_name |
++------------+--------------+
+|          1 | Arun Kumar   |
++------------+--------------+
+
+ROLLBACK;
+
+After ROLLBACK:
++------------+--------------+
+| student_id | student_name |
++------------+--------------+
+|          1 | Arun         |
++------------+--------------+
+
+Expected:
+Changes cancelled. Original data restored.
+
+COMMIT example:
+
+START TRANSACTION;
+UPDATE Student
+SET student_name = 'Arun Kumar'
+WHERE student_id = 1;
+
+COMMIT;
+
+After COMMIT:
++------------+--------------+
+| student_id | student_name |
++------------+--------------+
+|          1 | Arun Kumar   |
++------------+--------------+
+
+Expected:
+Query OK. Changes committed successfully.
+
+Note: Run the ROLLBACK example and COMMIT example separately.
+After the ROLLBACK example, the name remains Arun.
+After the COMMIT example, the name becomes Arun Kumar.
+
+
+TASK 13: STUDENTS WHO HAVE NOT COMPLETED PAYMENT
+------------------------------------------------
+Query:
+SELECT s.student_id, s.student_name, c.course_name,
+       p.amount, p.payment_status
+FROM Student s
+INNER JOIN Enrollment e ON s.student_id = e.student_id
+INNER JOIN Course c ON e.course_id = c.course_id
+INNER JOIN Payment p ON e.enrollment_id = p.enrollment_id
+WHERE p.payment_status <> 'SUCCESS';
+
+Expected Output:
++------------+--------------+----------------------+----------+----------------+
+| student_id | student_name | course_name          | amount   | payment_status |
++------------+--------------+----------------------+----------+----------------+
+|          2 | Priya        | Web Development      |     0.00 | PENDING        |
+|          4 | Divya        | Machine Learning     |  5000.00 | PENDING        |
+|          7 | Ram          | Database Management  |     0.00 | FAILED         |
+|          8 | Sneha        | Web Development      |     0.00 | PENDING        |
++------------+--------------+----------------------+----------+----------------+
+4 rows in set
+
+
+END OF OUTPUT
+=============
