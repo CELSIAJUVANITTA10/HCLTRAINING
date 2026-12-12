@@ -1,0 +1,31 @@
+[LIFECYCLE] LifecycleLogger initialized (@PostConstruct)
+[SINGLETON] Constructor called
+[SINGLETON] Initialized
+
+========== NOTIFICATION DEMO ==========
+Using @Primary implementation:
+[EMAIL] To: user@example.com | Message: Your order has been shipped.
+
+Using @Qualifier implementation:
+[SMS] To: +919876543210 | Message: Your OTP is 482913.
+
+========== BEAN SCOPE DEMO ==========
+Singleton #1 identity: 874153561
+Singleton #2 identity: 874153561
+Same singleton instance? true
+
+[PROTOTYPE] Constructor called
+[PROTOTYPE] Initialized
+[PROTOTYPE] Constructor called
+[PROTOTYPE] Initialized
+
+Prototype #1 identity: 1398508580
+Prototype #2 identity: 1251285265
+Same prototype instance? false
+
+=======================================
+
+[SINGLETON] Destroy callback called
+[LIFECYCLE] LifecycleLogger is being destroyed (@PreDestroy)
+
+BUILD SUCCESS
