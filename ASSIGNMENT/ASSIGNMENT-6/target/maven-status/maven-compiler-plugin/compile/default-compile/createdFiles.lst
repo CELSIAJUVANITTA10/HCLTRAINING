@@ -1,0 +1,11 @@
+com\assignment\studentapi\controller\StudentController.class
+com\assignment\studentapi\dto\StudentPatchRequest.class
+com\assignment\studentapi\dto\StudentResponse.class
+com\assignment\studentapi\exception\DuplicateEmailException.class
+com\assignment\studentapi\repository\StudentRepository.class
+com\assignment\studentapi\StudentApiApplication.class
+com\assignment\studentapi\exception\GlobalExceptionHandler.class
+com\assignment\studentapi\entity\Student.class
+com\assignment\studentapi\exception\StudentNotFoundException.class
+com\assignment\studentapi\service\StudentService.class
+com\assignment\studentapi\dto\StudentRequest.class

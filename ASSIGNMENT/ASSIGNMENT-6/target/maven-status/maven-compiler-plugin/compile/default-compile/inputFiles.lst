@@ -1,0 +1,11 @@
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\controller\StudentController.java
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\dto\StudentPatchRequest.java
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\dto\StudentRequest.java
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\dto\StudentResponse.java
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\entity\Student.java
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\exception\DuplicateEmailException.java
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\exception\GlobalExceptionHandler.java
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\exception\StudentNotFoundException.java
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\repository\StudentRepository.java
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\service\StudentService.java
+D:\HCLPREP\HCLTRAINING\ASSIGNMENT\ASSIGNMENT-6\src\main\java\com\assignment\studentapi\StudentApiApplication.java
