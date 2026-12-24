@@ -1,0 +1,4 @@
+com\orders\OrderRepository.class
+com\orders\NotificationSender.class
+com\orders\Order.class
+com\orders\OrderService.class
